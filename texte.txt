@@ -1,1 +1,1 @@
-Git et GitHub
+Objectif : Utiliser Git et GitHub depuis Google Colab
